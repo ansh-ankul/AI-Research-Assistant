@@ -1,0 +1,38 @@
+# Core LangChain and LangGraph
+langchain==0.1.0
+langchain-openai==0.0.5
+langgraph==0.0.26
+langchain-community==0.0.10
+
+# OpenAI and AI
+openai==1.6.1
+tiktoken==0.5.2
+
+# Vector Store and Memory
+faiss-cpu==1.7.4
+chromadb==0.4.22
+
+# Web Search
+duckduckgo-search==5.1.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+
+# API and Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# UI
+streamlit==1.28.1
+plotly==5.17.0
+
+# Utilities
+python-dotenv==1.0.0
+httpx==0.25.2
+aiofiles==23.2.1
+
+# Development
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
