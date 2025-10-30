@@ -22,6 +22,10 @@ All agents collaborate through a shared **FAISS vector store** for cross-referen
 - **Interactive UI**: Streamlit interface with real-time updates
 - **REST API**: FastAPI backend for programmatic access
 
+## Images
+<img width="1710" height="943" alt="image" src="https://github.com/user-attachments/assets/bd95db82-e2a1-4f15-919e-7be28fb36be4" />
+
+
 ## 📋 Prerequisites
 
 - Python 3.8+
